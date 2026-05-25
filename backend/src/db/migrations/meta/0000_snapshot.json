@@ -1,0 +1,155 @@
+{
+  "id": "8822a037-2959-41a5-bc45-f670e5807ae1",
+  "prevId": "00000000-0000-0000-0000-000000000000",
+  "version": "7",
+  "dialect": "postgresql",
+  "tables": {
+    "public.employee": {
+      "name": "employee",
+      "schema": "",
+      "columns": {
+        "ID": {
+          "name": "ID",
+          "type": "varchar(11)",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "Name": {
+          "name": "Name",
+          "type": "varchar(30)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "Birthdate": {
+          "name": "Birthdate",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "Sex": {
+          "name": "Sex",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "Address": {
+          "name": "Address",
+          "type": "varchar(200)",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "Salary": {
+          "name": "Salary",
+          "type": "numeric(12, 4)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "NIK": {
+          "name": "NIK",
+          "type": "varchar(10)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "EntryDate": {
+          "name": "EntryDate",
+          "type": "timestamp",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "UpdateDate": {
+          "name": "UpdateDate",
+          "type": "timestamp",
+          "primaryKey": false,
+          "notNull": false
+        }
+      },
+      "indexes": {
+        "idx_employee_name": {
+          "name": "idx_employee_name",
+          "columns": [
+            {
+              "expression": "Name",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        },
+        "idx_employee_birthdate": {
+          "name": "idx_employee_birthdate",
+          "columns": [
+            {
+              "expression": "Birthdate",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        },
+        "idx_employee_sex": {
+          "name": "idx_employee_sex",
+          "columns": [
+            {
+              "expression": "Sex",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        },
+        "idx_employee_salary": {
+          "name": "idx_employee_salary",
+          "columns": [
+            {
+              "expression": "Salary",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {
+        "employee_NIK_unique": {
+          "name": "employee_NIK_unique",
+          "nullsNotDistinct": false,
+          "columns": [
+            "NIK"
+          ]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    }
+  },
+  "enums": {},
+  "schemas": {},
+  "sequences": {},
+  "roles": {},
+  "policies": {},
+  "views": {},
+  "_meta": {
+    "columns": {},
+    "schemas": {},
+    "tables": {}
+  }
+}
